@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8263: interactive labs for Efficiency and productivity analysis (UMH Master's Degree in Computational Statistics and Data Science for Decision Making)"
+version: "1.0.0"
+doi: "10.5281/zenodo.25769757"
+license: MIT
+url: "https://campusia-mastercienciadatos.github.io/umh8263/"
+repository-code: "https://github.com/campusia-mastercienciadatos/umh8263"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Aparicio Baeza"
+    given-names: "Juan"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-0867-0004"
+  - family-names: "Guillén García"
+    given-names: "María Dolores"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-2445-5654"
+keywords:
+  - data envelopment analysis
+  - efficiency
+  - productivity
+  - Malmquist index
+  - benchmarking
+  - efficiency analysis trees
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor

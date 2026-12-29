@@ -1,0 +1,35 @@
+/* ══ Currículo de la 8263 como datos. RA literales de la guía UMH (es, en). Temas y laboratorios: propuesta pendiente de revisión. ══ */
+const CURSO = {codigo: '8263', modulos: [{id: 'A', c: '#A1222B'}, {id: 'B', c: '#1F5673'}, {id: 'C', c: '#0E7C66'}, {id: 'D', c: '#6A4C93'}]};
+const RA = raDe([
+  ['Conhecer as principais ferramentas da análise envoltória de dados.', _('Calcular eficiencias con rendimientos constantes y variables y leer referentes.', 'Compute efficiencies with constant and variable returns and read peers.', 'Calcular eficiências com rendimentos constantes e variáveis e ler referências.')],
+  ['Conhecer as principais ferramentas de ranking e benchmarking baseadas em análise envoltória de dados.', _('Fijar objetivos y ordenar unidades con supereficiencia y eficiencia cruzada.', 'Set targets and rank units with super-efficiency and cross-efficiency.', 'Fixar metas e ordenar unidades com supereficiência e eficiência cruzada.')],
+  ['Conhecer as principais medidas não paramétricas de mudança na produtividade ao longo do tempo.', _('Descomponer el índice de Malmquist en acercamiento y desplazamiento de la frontera.', 'Decompose the Malmquist index into catch-up and frontier shift.', 'Decompor o índice de Malmquist em aproximação e deslocação da fronteira.')],
+  ['Conhecer a relação existente entre técnicas de machine learning e a análise envoltória de dados', _('Comparar la frontera de un árbol con las de DEA y FDH.', 'Compare the frontier of a tree with those of DEA and FDH.', 'Comparar a fronteira de uma árvore com as de DEA e FDH.')],
+  ['Utilizar software de ciência de dados para a estimação da eficiência e da produtividade', _('Leer y adaptar el código en Python de cada simulador. Manejar un paquete completo no se trabaja.', 'Read and adapt the Python code of each simulator. Using a full package is not covered.', 'Ler e adaptar o código em Python de cada simulador. Usar um pacote completo não se trabalha.')]
+]);
+const TEMAS = [
+  {id: 'A1', mod: 'A', ra: ['RA1', 'RA5'], t: _('Frontera y rendimientos a escala', 'Frontier and returns to scale', 'Fronteira e rendimentos à escala')},
+  {id: 'A2', mod: 'A', ra: ['RA1', 'RA5'], t: _('Eficiencia radial y referentes', 'Radial efficiency and peers', 'Eficiência radial e referências')},
+  {id: 'B1', mod: 'B', ra: ['RA2'], t: _('Objetivos y holguras', 'Targets and slacks', 'Metas e folgas')},
+  {id: 'B2', mod: 'B', ra: ['RA2'], t: _('Rankings', 'Rankings', 'Rankings')},
+  {id: 'C1', mod: 'C', ra: ['RA3'], t: _('Cambio de la productividad', 'Productivity change', 'Mudança da produtividade')},
+  {id: 'D1', mod: 'D', ra: ['RA1', 'RA5'], t: _('Fronteras robustas y entorno', 'Robust frontiers and environment', 'Fronteiras robustas e ambiente')},
+  {id: 'D2', mod: 'D', ra: ['RA4', 'RA5'], t: _('Fronteras con árboles', 'Tree-based frontiers', 'Fronteiras com árvores')}
+];
+const MISIONES = [
+  {id: 'frontera', hub: _('Frontera', 'Frontier', 'Fronteira'), ico: 'chart', c: '#A1222B', temas: ['A1'], t: _('Mover la frontera', 'Moving the frontier', 'Mover a fronteira'), d: _('Arrastra unidades y compara rendimientos constantes y variables.', 'Drag units and compare constant and variable returns.', 'Arraste unidades e compare rendimentos constantes e variáveis.')},
+  {id: 'radial', hub: _('Radial', 'Radial', 'Radial'), ico: 'target', c: '#B5452B', temas: ['A2'], t: _('Encoger recursos hasta la frontera', 'Shrinking resources to the frontier', 'Encolher recursos até à fronteira'), d: _('Elige una unidad con dos entradas y busca a sus referentes.', 'Choose a unit with two inputs and look for its peers.', 'Escolha uma unidade com duas entradas e procure as suas referências.')},
+  {id: 'objetivos', hub: _('Objetivos', 'Targets', 'Metas'), ico: 'route', c: '#1F5673', temas: ['B1'], t: _('¿Qué objetivo es alcanzable?', 'Which target is achievable?', 'Que meta é alcançável?'), d: _('Compara el objetivo radial con el más cercano.', 'Compare the radial target with the closest one.', 'Compare a meta radial com a mais próxima.')},
+  {id: 'ranking', hub: _('Ranking', 'Ranking', 'Ranking'), ico: 'layers', c: '#8A5A00', temas: ['B2'], t: _('Ordenar a las que empatan', 'Ranking the tied ones', 'Ordenar as que empatam'), d: _('Desempata con supereficiencia y eficiencia cruzada.', 'Break ties with super-efficiency and cross-efficiency.', 'Desempate com supereficiência e eficiência cruzada.')},
+  {id: 'malmquist', hub: _('Malmquist', 'Malmquist', 'Malmquist'), ico: 'clock', c: '#0E7C66', temas: ['C1'], t: _('¿Mejoras tú o mejora el sector?', 'Is it you or the sector that improves?', 'Melhora você ou melhora o setor?'), d: _('Mueve unidades entre dos años y descompón el cambio.', 'Move units between two years and decompose the change.', 'Mova unidades entre dois anos e decomponha a mudança.')},
+  {id: 'robusta', hub: _('Robusta', 'Robust', 'Robusta'), ico: 'shield', c: '#454A5C', temas: ['D1'], t: _('Una unidad rara y el entorno', 'An odd unit and the environment', 'Uma unidade estranha e o ambiente'), d: _('Añade un dato atípico y compara solo con quien es comparable.', 'Add an outlier and compare only with comparable units.', 'Acrescente um dado atípico e compare só com quem é comparável.')},
+  {id: 'arbol', hub: _('Árbol', 'Tree', 'Árvore'), ico: 'cpu', c: '#6A4C93', temas: ['D2'], t: _('Un árbol que dibuja fronteras', 'A tree that draws frontiers', 'Uma árvore que desenha fronteiras'), d: _('Elige el número de hojas y compara el error con DEA y FDH.', 'Choose the number of leaves and compare the error with DEA and FDH.', 'Escolha o número de folhas e compare o erro com DEA e FDH.')}
+];
+const REFS = [...REFS_BASE,
+  {txt: 'Charnes, A., Cooper, W. W. & Rhodes, E. (1978). Measuring the efficiency of decision making units. European Journal of Operational Research, 2(6), 429–444.', doi: '10.1016/0377-2217(78)90138-8'},
+  {txt: 'Banker, R. D., Charnes, A. & Cooper, W. W. (1984). Some models for estimating technical and scale inefficiencies in data envelopment analysis. Management Science, 30(9), 1078–1092.', doi: '10.1287/mnsc.30.9.1078'},
+  {txt: 'Andersen, P. & Petersen, N. C. (1993). A procedure for ranking efficient units in data envelopment analysis. Management Science, 39(10), 1261–1264.', doi: '10.1287/mnsc.39.10.1261'},
+  {txt: 'Cazals, C., Florens, J.-P. & Simar, L. (2002). Nonparametric frontier estimation: a robust approach. Journal of Econometrics, 106(1), 1–25.', doi: '10.1016/S0304-4076(01)00080-X'},
+  {txt: 'Esteve, M., Aparicio, J., Rabasa, A. & Rodriguez-Sala, J. J. (2020). Efficiency analysis trees: a new methodology for estimating production frontiers through decision trees. Expert Systems with Applications, 162, 113783.', doi: '10.1016/j.eswa.2020.113783'},
+  {txt: 'Cooper, W. W., Seiford, L. M. & Tone, K. Introduction to data envelopment analysis and its uses. Springer. (Bibliografía de la guía docente.)'},
+  {txt: 'Zhu, J. Quantitative models for performance evaluation and benchmarking. Springer. (Bibliografía de la guía docente.)'}];

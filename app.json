@@ -1,0 +1,95 @@
+{
+ "codigo": "8263",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Análisis de eficiencia y productividad",
+  "en": "Efficiency and productivity analysis",
+  "pt": "Análise de eficiência e produtividade"
+ },
+ "title": {
+  "es": "umh8263 · Análisis de eficiencia y productividad",
+  "en": "umh8263 · Efficiency and productivity analysis",
+  "pt": "umh8263 · Análise de eficiência e produtividade"
+ },
+ "eyebrow": {
+  "es": "UMH 8263 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8263 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8263 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "¿Quién produce mejor <em>y cuánto le falta al resto?</em>",
+  "en": "Who produces best <em>and how far behind are the rest?</em>",
+  "pt": "Quem produz melhor <em>e quanto falta aos restantes?</em>"
+ },
+ "lede": {
+  "es": "Siete laboratorios de análisis envolvente de datos: arrastra unidades y mira moverse la frontera, busca referentes y objetivos, ordena a las eficientes, sigue la productividad en el tiempo y estima fronteras robustas y con árboles. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Seven labs on data envelopment analysis: drag units and watch the frontier move, look for peers and targets, rank the efficient ones, follow productivity over time and estimate robust and tree-based frontiers. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Sete laboratórios de análise envoltória de dados: arraste unidades e veja mover-se a fronteira, procure referências e metas, ordene as eficientes, siga a produtividade no tempo e estime fronteiras robustas e com árvores. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Siete laboratorios interactivos de apoyo a Análisis de eficiencia y productividad (UMH 8263): fronteras DEA, eficiencia radial, objetivos, rankings, índice de Malmquist, fronteras robustas y árboles de eficiencia.",
+  "en": "Seven interactive labs supporting Efficiency and productivity analysis (UMH 8263): DEA frontiers, radial efficiency, targets, rankings, Malmquist index, robust frontiers and efficiency trees.",
+  "pt": "Sete laboratórios interativos de apoio a Análise de eficiência e produtividade (UMH 8263): fronteiras DEA, eficiência radial, metas, rankings, índice de Malmquist, fronteiras robustas e árvores de eficiência."
+ },
+ "modelo": {
+  "es": "Las unidades son simuladas y tienen una o dos entradas para poder dibujarlas. Con más variables se resuelve un programa lineal por unidad.",
+  "en": "The units are simulated and have one or two inputs so that they can be drawn. With more variables, one linear program is solved per unit.",
+  "pt": "As unidades são simuladas e têm uma ou duas entradas para poderem ser desenhadas. Com mais variáveis resolve-se um programa linear por unidade."
+ },
+ "tutor": "Recuerda que la eficiencia DEA es relativa a las unidades observadas: un 100 % no significa que no se pueda mejorar.",
+ "desc": {
+  "es": "Fronteras DEA que se arrastran, objetivos, rankings, productividad en el tiempo, fronteras robustas y árboles de eficiencia.",
+  "en": "Draggable DEA frontiers, targets, rankings, productivity over time, robust frontiers and efficiency trees.",
+  "pt": "Fronteiras DEA que se arrastam, metas, rankings, produtividade no tempo, fronteiras robustas e árvores de eficiência."
+ },
+ "icono": "chart",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "Juan",
+   "apellidos": "Aparicio Baeza",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-0867-0004"
+  },
+  {
+   "nombre": "María Dolores",
+   "apellidos": "Guillén García",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-2445-5654"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "Conocer las principales herramientas del análisis envolvente de datos.",
+   "Conocer las principales herramientas de ranking y benchmarking basadas en análisis envolvente de datos.",
+   "Conocer las principales medidas no paramétricas de cambio en la productividad a lo largo del tiempo.",
+   "Conocer la relación existente entre técnicas de machine learning y el análisis envolvente de datos",
+   "Manejar software de ciencia de datos para la estimación de la eficiencia y la productividad"
+  ],
+  "ra_en": [
+   "Learning the main tools of data envelopment analysis.",
+   "Learning the main ranking and benchmarking tools based on data envelopment analysis.",
+   "Learning the main non-parametric measures of productivity change over time.",
+   "Learning the relationship between machine learning techniques and data envelopment analysis",
+   "Handling data science software for estimating efficiency and productivity"
+  ],
+  "ud_es": [
+   "Evaluación de la eficiencia con modelos no paramétricos",
+   "Variables de entorno y fronteras robustas (DEA condicional)",
+   "Medición del cambio en la productividad en el tiempo",
+   "Estimación de fronteras de producción mediante métodos de machine learning"
+  ],
+  "ud_en": [
+   "Evaluation of the efficiency with models no parametric",
+   "Benchmarking in DEA",
+   "Measurement of the change in the productivity in the time",
+   "Estimate of borders of production by means of methods of machine learning"
+  ],
+  "val": "21/06/2026"
+ }
+}
